@@ -10,7 +10,7 @@ date: '2026-07-08T08:40:08.115Z'
 category: CIJ
 code: GREEN
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_date_coding_samples_01.png
+image: /images/bolijie/tests/bolijie_date_coding_samples_01.webp
 ---
 
 
@@ -67,7 +67,7 @@ Với bề dày kinh nghiệm trong lĩnh vực giải pháp in phun công nghi�
 | **Chuẩn an toàn xuất khẩu** | Đạt RoHS 2.0, REACH, Halogen-Free | An toàn cho linh kiện vi mạch điện tử và bao bì thực phẩm |
 
 
-![Mẫu in date hạn sử dụng và mã số lô trên bao bì thành phẩm công nghiệp](/images/bolijie/tests/bolijie_date_coding_samples_01.png)
+![Mẫu in date hạn sử dụng và mã số lô trên bao bì thành phẩm công nghiệp](/images/bolijie/tests/bolijie_date_coding_samples_01.webp)
 *Thành phẩm in date code và mã vạch QR code thực tế bằng công nghệ in phun công nghiệp*
 
 ## 2. Quy Trình Bảo Trì Ca Máy & Kiểm Soát Nét Mã Hóa Date/Barcode

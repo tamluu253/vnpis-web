@@ -10,7 +10,7 @@ date: '2026-07-08T08:40:08.102Z'
 category: CIJ
 code: WHITE-CABLE
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_tw1_grey_pigment_02.jpg
+image: /images/bolijie/tests/bolijie_tw1_grey_pigment_02.webp
 ---
 
 
@@ -67,7 +67,7 @@ Với bề dày kinh nghiệm trong lĩnh vực giải pháp in phun công nghi�
 | **Chuẩn an toàn xuất khẩu** | Đạt RoHS 2.0, REACH, Halogen-Free | An toàn cho linh kiện vi mạch điện tử và bao bì thực phẩm |
 
 
-![Mực pigment CIJ màu xám TW1 in dây cáp điện tương phản cao](/images/bolijie/tests/bolijie_tw1_grey_pigment_02.jpg)
+![Mực pigment CIJ màu xám TW1 in dây cáp điện tương phản cao](/images/bolijie/tests/bolijie_tw1_grey_pigment_02.webp)
 *Mực pigment màu xám TW1 chuyên dụng in vạch mã định danh trên dây cáp điện và ống dẫn kỹ thuật*
 
 ## 2. Quy Trình Bảo Trì Ca Máy & Kiểm Soát Nét Mã Hóa Date/Barcode

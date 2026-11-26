@@ -10,7 +10,7 @@ solution: Hệ thống In UV Single Pass + Camera Vision + Mực UV chuẩn y t�
 result: >-
   Tốc độ 50.000 hộp/giờ. Khả năng truy xuất nguồn gốc 100%. Loại bỏ hoàn toàn
   hàng giả.
-image: /images/bolijie/tests/bolijie_security_anti_counterfeit_black_01.jpg
+image: /images/bolijie/tests/bolijie_security_anti_counterfeit_black_01.webp
 ---
 
 # Thách Thức Của Khách Hàng
@@ -31,7 +31,7 @@ Chúng tôi sử dụng đầu in công nghiệp **Ricoh Gen5** gắn trực ti�
 
 
 
-![Thử nghiệm mực in date CIJ bảo mật chống làm giả trên bao bì cao cấp](/images/bolijie/tests/bolijie_security_anti_counterfeit_black_01.jpg)
+![Thử nghiệm mực in date CIJ bảo mật chống làm giả trên bao bì cao cấp](/images/bolijie/tests/bolijie_security_anti_counterfeit_black_01.webp)
 *Mực in date bảo mật chống hàng giả, tích hợp hoạt chất chống sao chép quang học*
 
 ## 2. Mực In UV Sấy Đèn LED Tức Thì

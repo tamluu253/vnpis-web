@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://vnpis.com/images/products/parts/part_r5_stt3.png',
+        url: 'https://vnpis.com/images/products/parts/part_r5_stt3.webp',
         width: 800,
         height: 600,
         alt: 'Linh kiện phụ tùng máy in tampon và in lụa VNPIS',

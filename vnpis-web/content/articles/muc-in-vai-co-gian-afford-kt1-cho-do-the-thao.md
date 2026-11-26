@@ -10,7 +10,7 @@ date: '2026-07-18T00:19:07.771Z'
 category: Afford
 code: KT1
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_textile_cotton_black_01.jpg
+image: /images/bolijie/tests/bolijie_textile_cotton_black_01.webp
 ---
 
 Quần áo thể thao (Gym, Yoga, Đồ bơi) thường được may từ các loại vải có độ co giãn cực cao như Spandex, Lycra pha Polyester. In nhãn lên các chất liệu này thường gặp lỗi nứt gãy (Cracking) khi bị kéo giãn. **Afford KT1** chính là cứu tinh của bạn.
@@ -42,7 +42,7 @@ Khi được pha trộn đúng tỷ lệ với chất đóng rắn (Hardener), A
 | **Khả năng chịu nhiệt độ** | Bền bỉ từ -20°C đến 120°C | Thử nghiệm sốc nhiệt trong buồng kiểm tra khí hậu |
 
 
-![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_01.jpg)
+![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_01.webp)
 *Mẫu in thử nghiệm mực in bám dính cao trên nền sợi vải cotton và vải dệt tối màu*
 
 ## 2. Quy Trình Vận Hành Tiêu Chuẩn & Kiểm Soát Rủi Ro Tại Xưởng

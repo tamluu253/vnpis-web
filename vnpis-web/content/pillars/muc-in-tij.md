@@ -5,7 +5,7 @@ description: >-
   gốc nước/gốc dung môi và giải pháp mực TIJ chuẩn công nghiệp từ VNPIS.
 date: '2026-07-08T04:00:00.000Z'
 category: TIJ Ink
-image: /images/bolijie/tests/bolijie_tij_cartridge_online_06.jpg
+image: /images/bolijie/tests/bolijie_tij_cartridge_online_06.webp
 ---
 
 # Công Nghệ Mực In TIJ (Thermal Inkjet) Là Gì?
@@ -34,7 +34,7 @@ Sự phát triển mạnh mẽ nhất của TIJ trong thập kỷ qua chính là
 #
 
 
-![Hộp mực in date nhiệt TIJ 12.7mm nhanh khô trên bao bì nhôm và nhựa](/images/bolijie/tests/bolijie_tij_cartridge_online_06.jpg)
+![Hộp mực in date nhiệt TIJ 12.7mm nhanh khô trên bao bì nhôm và nhựa](/images/bolijie/tests/bolijie_tij_cartridge_online_06.webp)
 *Hộp mực in date nhiệt TIJ 12.7mm công nghệ HP45 nhanh khô 1 giây trên mọi chất liệu màng tráng bóng*
 
 ## 2. Mực TIJ Gốc Dung Môi (Solvent-based Ink)

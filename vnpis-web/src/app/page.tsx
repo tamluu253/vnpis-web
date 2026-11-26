@@ -10,6 +10,7 @@ export const dynamicParams = true;
 import React from 'react';
 import Link from 'next/link';
 import { ArrowRight, BarChart3, ShieldCheck, Settings, CheckCircle2, Factory, Phone } from 'lucide-react';
+import CijTijAdBanner from '@/components/CijTijAdBanner';
 
 export default function Home() {
   return (
@@ -37,6 +38,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 1.5. PROMINENT CIJ & TIJ INK CAMPAIGN BANNER (BLJINK EMPIRICAL PROOF) */}
+      <CijTijAdBanner />
 
       {/* 2. CORE PILLARS */}
       <section className="py-24 bg-white relative">

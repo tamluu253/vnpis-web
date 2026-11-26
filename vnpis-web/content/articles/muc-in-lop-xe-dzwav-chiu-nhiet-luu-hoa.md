@@ -11,7 +11,7 @@ category: DOD
 code: DZWAV
 mediaExt: mp4
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_twav_vulcanization_acid_alkali_01.jpg
+image: /images/bolijie/tests/bolijie_twav_vulcanization_acid_alkali_01.webp
 ---
 
 
@@ -67,7 +67,7 @@ Với bề dày kinh nghiệm trong lĩnh vực giải pháp in phun công nghi�
 | **Khả năng chịu nhiệt độ** | Bền bỉ từ -20°C đến 120°C | Thử nghiệm sốc nhiệt trong buồng kiểm tra khí hậu |
 
 
-![Mực in lốp xe cao su TWAV chịu nhiệt lưu hóa và kháng hóa chất axit kiềm](/images/bolijie/tests/bolijie_twav_vulcanization_acid_alkali_01.jpg)
+![Mực in lốp xe cao su TWAV chịu nhiệt lưu hóa và kháng hóa chất axit kiềm](/images/bolijie/tests/bolijie_twav_vulcanization_acid_alkali_01.webp)
 *Mực trắng TWAV in lốp xe và cao su chịu nhiệt độ lưu hóa 200°C, kháng dung dịch axit và kiềm mạnh*
 
 ## 2. Quy Trình Vận Hành Tiêu Chuẩn & Kiểm Soát Rủi Ro Tại Xưởng

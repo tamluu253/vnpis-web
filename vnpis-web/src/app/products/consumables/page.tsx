@@ -153,7 +153,7 @@ const CATEGORIES_DATA = [
     desc: 'Cung cấp đồng bộ hơn 40+ mã linh kiện phụ tùng cơ khí thay thế cho máy in pad và in lụa: Gá dao gạt tâm lỗ 80mm, bàn đỡ máng mực vi chỉnh X/Y hai chiều, trụ sắt Ø19mm và tấm gá đầu in silicone, cùm kẹp bàn in 57mm, con chạy chữ T và ốc vít đặc chủng chuẩn máy Zhongke, Hongyi, Kelong.',
     url: '/products/consumables/linh-kien-phu-tung',
     icon: Wrench,
-    image: '/images/products/parts/part_r5_stt3.png',
+    image: '/images/products/parts/part_r5_stt3.webp',
     highlights: [
       'Gá dao gạt 4"/6" hợp kim nhôm tâm lỗ 80mm chuẩn quốc tế',
       'Bàn đỡ máng mực vi chỉnh X/Y kèm khóa định vị chính xác',

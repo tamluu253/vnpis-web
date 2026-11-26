@@ -10,7 +10,7 @@ date: '2026-07-18T00:19:15.797Z'
 category: Afford
 code: KT1
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_textile_cotton_black_05.png
+image: /images/bolijie/tests/bolijie_textile_cotton_black_05.webp
 ---
 
 Với hiệu năng vượt trội và các chứng nhận an toàn quốc tế, **Afford KT1** đang bị làm nhái, pha trộn rất nhiều trên thị trường gây ảnh hưởng nghiêm trọng đến các xưởng may xuất khẩu (bị trả hàng do test hóa chất không đạt).
@@ -45,7 +45,7 @@ Liên hệ hotline VNPIS ngay hôm nay để nhận mẫu test thử Afford KT1 
 | **Khả năng chịu nhiệt độ** | Bền bỉ từ -20°C đến 120°C | Thử nghiệm sốc nhiệt trong buồng kiểm tra khí hậu |
 
 
-![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_05.png)
+![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_05.webp)
 *Mẫu in thử nghiệm mực in bám dính cao trên nền sợi vải cotton và vải dệt tối màu*
 
 ## 2. Quy Trình Vận Hành Tiêu Chuẩn & Kiểm Soát Rủi Ro Tại Xưởng

@@ -10,7 +10,7 @@ date: '2026-07-18T00:19:12.791Z'
 category: Afford
 code: KT1
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_textile_cotton_black_03.jpg
+image: /images/bolijie/tests/bolijie_textile_cotton_black_03.webp
 ---
 
 Làn da của trẻ sơ sinh mỏng manh hơn người lớn tới 5 lần, do đó quần áo trẻ em luôn đòi hỏi loại bỏ hoàn toàn mác vải gây xước da. Thay vào đó, in Tagless là tiêu chuẩn bắt buộc. Nhưng mực in đó có an toàn không?
@@ -47,7 +47,7 @@ Các thương hiệu đồ sơ sinh cao cấp hoàn toàn có thể an tâm sử
 | **Khả năng chịu nhiệt độ** | Bền bỉ từ -20°C đến 120°C | Thử nghiệm sốc nhiệt trong buồng kiểm tra khí hậu |
 
 
-![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_03.jpg)
+![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_03.webp)
 *Mẫu in thử nghiệm mực in bám dính cao trên nền sợi vải cotton và vải dệt tối màu*
 
 ## 2. Quy Trình Vận Hành Tiêu Chuẩn & Kiểm Soát Rủi Ro Tại Xưởng

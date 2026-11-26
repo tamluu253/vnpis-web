@@ -11,7 +11,7 @@ date: '2026-07-18T00:15:11.602Z'
 category: Afford
 code: KT1
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_textile_cotton_black_05.png
+image: /images/bolijie/tests/bolijie_textile_cotton_black_05.webp
 ---
 
 Xu hướng in mác thông số trực tiếp lên vải (Tagless Label) đang chiếm lĩnh thị trường dệt may toàn cầu nhờ sự thoải mái, không gây ngứa ngáy cho người mặc. **Afford KT1 (Serie 50)** là dòng mực Pad in vải hàng đầu từ Tây Ban Nha.
@@ -45,7 +45,7 @@ Xu hướng in mác thông số trực tiếp lên vải (Tagless Label) đang c
 | **Khả năng chịu nhiệt độ** | Bền bỉ từ -20°C đến 120°C | Thử nghiệm sốc nhiệt trong buồng kiểm tra khí hậu |
 
 
-![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_05.png)
+![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_05.webp)
 *Mẫu in thử nghiệm mực in bám dính cao trên nền sợi vải cotton và vải dệt tối màu*
 
 ## 2. Quy Trình Vận Hành Tiêu Chuẩn & Kiểm Soát Rủi Ro Tại Xưởng

@@ -11,7 +11,7 @@ category: CIJ
 code: GLASS-INK
 mediaExt: mp4
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_twhg_white_glass_bottle_01.jpg
+image: /images/bolijie/tests/bolijie_twhg_white_glass_bottle_01.webp
 ---
 
 
@@ -68,7 +68,7 @@ Với bề dày kinh nghiệm trong lĩnh vực giải pháp in phun công nghi�
 | **Chuẩn an toàn xuất khẩu** | Đạt RoHS 2.0, REACH, Halogen-Free | An toàn cho linh kiện vi mạch điện tử và bao bì thực phẩm |
 
 
-![Mực in date màu trắng TWHG bám dính siêu cường trên vỏ chai thủy tinh đồ uống](/images/bolijie/tests/bolijie_twhg_white_glass_bottle_01.jpg)
+![Mực in date màu trắng TWHG bám dính siêu cường trên vỏ chai thủy tinh đồ uống](/images/bolijie/tests/bolijie_twhg_white_glass_bottle_01.webp)
 *Mực trắng TWHG in date trên chai lọ thủy tinh ướt lạnh, chống ngưng tụ hơi nước và ma sát*
 
 ## 2. Quy Trình Bảo Trì Ca Máy & Kiểm Soát Nét Mã Hóa Date/Barcode

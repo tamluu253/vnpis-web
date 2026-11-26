@@ -5,7 +5,7 @@ description: >-
   trên bề mặt không bằng phẳng và giải pháp mực bám dính siêu cường từ VNPIS.
 date: '2026-07-08T05:00:00.000Z'
 category: CIJ Ink
-image: /images/bolijie/tests/bolijie_date_coding_samples_02.jpg
+image: /images/bolijie/tests/bolijie_date_coding_samples_02.webp
 ---
 
 # Công Nghệ CIJ (Continuous Inkjet) Là Gì?
@@ -24,7 +24,7 @@ Tại sao hệ thống phức tạp, tốn dung môi (Makeup) để thu hồi n�
 #
 
 
-![Mẫu in date hạn sử dụng và mã số lô trên bao bì thành phẩm công nghiệp](/images/bolijie/tests/bolijie_date_coding_samples_02.jpg)
+![Mẫu in date hạn sử dụng và mã số lô trên bao bì thành phẩm công nghiệp](/images/bolijie/tests/bolijie_date_coding_samples_02.webp)
 *Thành phẩm in date code và mã vạch QR code thực tế bằng công nghệ in phun công nghiệp*
 
 ## 2. Tốc Độ Dây Chuyền Chóng Mặt

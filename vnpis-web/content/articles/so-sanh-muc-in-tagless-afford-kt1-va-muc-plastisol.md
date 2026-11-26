@@ -10,7 +10,7 @@ date: '2026-07-18T00:19:13.793Z'
 category: Afford
 code: KT1
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_textile_cotton_black_01.jpg
+image: /images/bolijie/tests/bolijie_textile_cotton_black_01.webp
 ---
 
 Nhiều xưởng in vẫn đang phân vân giữa việc sử dụng mực Plastisol truyền thống để in lụa mác cổ, hay chuyển sang dùng mực in gốc dung môi như **Afford KT1** trên máy in Tampon. Dưới đây là bảng so sánh chi tiết.
@@ -21,7 +21,7 @@ Nhiều xưởng in vẫn đang phân vân giữa việc sử dụng mực Plast
 
 
 
-![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_01.jpg)
+![Độ sắc nét và khả năng ngấm bám của mực in trên chất liệu vải cotton đay đen](/images/bolijie/tests/bolijie_textile_cotton_black_01.webp)
 *Mẫu in thử nghiệm mực in bám dính cao trên nền sợi vải cotton và vải dệt tối màu*
 
 ## 2. Năng suất và tự động hóa

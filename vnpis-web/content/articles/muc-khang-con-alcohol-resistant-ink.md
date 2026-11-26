@@ -11,7 +11,7 @@ category: CIJ
 code: ALCOHOL-RES
 mediaExt: mp4
 author: VNPIS Engineering Team
-image: /images/bolijie/tests/bolijie_t113c_alcohol_resistant_01.jpg
+image: /images/bolijie/tests/bolijie_t113c_alcohol_resistant_01.webp
 ---
 
 
@@ -68,7 +68,7 @@ Với bề dày kinh nghiệm trong lĩnh vực giải pháp in phun công nghi�
 | **Chuẩn an toàn xuất khẩu** | Đạt RoHS 2.0, REACH, Halogen-Free | An toàn cho linh kiện vi mạch điện tử và bao bì thực phẩm |
 
 
-![Mực in phun CIJ T113C kháng cồn 90 độ và dung dịch sát khuẩn y tế](/images/bolijie/tests/bolijie_t113c_alcohol_resistant_01.jpg)
+![Mực in phun CIJ T113C kháng cồn 90 độ và dung dịch sát khuẩn y tế](/images/bolijie/tests/bolijie_t113c_alcohol_resistant_01.webp)
 *Mực in date T113C kháng cồn nồng độ cao (Ethanol / Isopropanol), dùng trong y tế và dược phẩm*
 
 ## 2. Quy Trình Bảo Trì Ca Máy & Kiểm Soát Nét Mã Hóa Date/Barcode

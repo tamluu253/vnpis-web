@@ -10,7 +10,7 @@ date: '2026-07-18T00:41:18.446Z'
 category: Máy In Tampon (PAD)
 code: PAD-MAINTENANCE
 author: VNPIS Engineering Team
-image: /images/real_photos/vnpis_workshop_photo_187.jpg
+image: /images/real_photos/vnpis_workshop_photo_187.webp
 ---
 
 Máy in tampon là thiết bị cơ khí - khí nén hoạt động liên tục với cường độ cao và tiếp xúc trực tiếp với hóa chất (mực in gốc dung môi). Do đó, **vệ sinh và bảo trì hàng ngày** là yếu tố sống còn để máy không bị hỏng vặt.
@@ -24,7 +24,7 @@ Máy in tampon là thiết bị cơ khí - khí nén hoạt động liên tục 
 
 
 
-![Dàn máy in tampon công nghiệp chuyên dụng tại nhà xưởng VNPIS dùng để in logo và ký tự lên sản phẩm](/images/real_photos/vnpis_workshop_photo_187.jpg)
+![Dàn máy in tampon công nghiệp chuyên dụng tại nhà xưởng VNPIS dùng để in logo và ký tự lên sản phẩm](/images/real_photos/vnpis_workshop_photo_187.webp)
 *Dàn máy in tampon (pad printing) công nghiệp tại xưởng VNPIS, bao gồm các thiết bị đang trong quá trình lắp đặt và vận hành.*
 
 ## 2. Bảo quản đầu in Silicone (Pad)
