@@ -7,7 +7,8 @@
     "build": "next build --webpack",
     "vercel-build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "gsc:sync": "node scripts/auto-gsc-sync.js"
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
