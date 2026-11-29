@@ -71,6 +71,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <FloatingContact />
+        <Script src="https://hub.vnpis.com/widget.js" data-site="vnpis.com" data-color="#1e40af" strategy="afterInteractive" />
       </body>
     </html>
   );
