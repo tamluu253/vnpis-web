@@ -1,8 +1,34 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
+const BOT_UA_REGEX =
+  /googlebot|adsbot-google|mediapartners-google|google-inspectiontool|googleother|bingbot|slurp|duckduckbot|baiduspider|yandexbot|sogou|exabot|facebot|facebookexternalhit|ia_archiver|semrushbot|ahrefsbot|mj12bot|dotbot|petalbot|bytespider|gptbot|claudebot|applebot|crawler|spider|bot\b/i;
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+
+  // Strictly hide & block /hrm and /api/hrm from Googlebot, crawlers, and search indexing
+  if (
+    pathname === '/hrm' ||
+    pathname.startsWith('/hrm/') ||
+    pathname.startsWith('/api/hrm')
+  ) {
+    const userAgent = request.headers.get('user-agent') || '';
+    if (BOT_UA_REGEX.test(userAgent)) {
+      return new NextResponse(null, {
+        status: 404,
+        headers: {
+          'X-Robots-Tag': 'noindex, nofollow, noarchive, nosnippet, noimageindex',
+          'Cache-Control': 'no-store, no-cache, must-revalidate',
+        },
+      });
+    }
+
+    const response = NextResponse.next();
+    response.headers.set('X-Robots-Tag', 'noindex, nofollow, noarchive, nosnippet, noimageindex');
+    response.headers.set('Cache-Control', 'private, no-store, no-cache, must-revalidate');
+    return response;
+  }
 
   // Skip static assets, api routes, _next files
   if (

@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/vnpis-analytics-dashboard', '/private/', '/dbg', '/hrm', '/pos', '/api/'],
+      disallow: ['/vnpis-analytics-dashboard', '/private/', '/dbg', '/hrm', '/hrm/', '/pos', '/api/'],
     },
     sitemap: 'https://vnpis.com/sitemap.xml',
   };

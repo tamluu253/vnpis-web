@@ -13,6 +13,32 @@ const nextConfig = {
     '/**': ['./content/**/*'],
   },
   outputFileTracingRoot: path.join(process.cwd(), '..'),
+  async headers() {
+    const noIndexHeaders = [
+      {
+        key: 'X-Robots-Tag',
+        value: 'noindex, nofollow, noarchive, nosnippet, noimageindex',
+      },
+      {
+        key: 'Cache-Control',
+        value: 'private, no-store, no-cache, must-revalidate',
+      },
+    ];
+    return [
+      {
+        source: '/hrm',
+        headers: noIndexHeaders,
+      },
+      {
+        source: '/hrm/:path*',
+        headers: noIndexHeaders,
+      },
+      {
+        source: '/api/hrm/:path*',
+        headers: noIndexHeaders,
+      },
+    ];
+  },
   async redirects() {
     return [
       {
