@@ -164,17 +164,24 @@ export async function BlogPostContainer({
             "@context": "https://schema.org",
             "@graph": [
               {
-                "@type": "Article",
+                "@type": metadata.schema_type || "Article",
                 "headline": metadata.title,
                 "description": metadata.description,
-                "image": metadata.image || (hasDedicatedMedia ? `https://vnpis.com/media/blog/${metadata.slug}.${metadata.mediaExt}` : 'https://vnpis.com/images/inanvnpis-logo.png'),
+                "datePublished": metadata.date || "2026-07-01T08:00:00+07:00",
+                "dateModified": metadata.updated || metadata.date || "2026-12-03T08:00:00+07:00",
+                "inLanguage": "vi-VN",
+                "image": metadata.image
+                  ? (metadata.image.startsWith('http') ? metadata.image : `https://vnpis.com${metadata.image}`)
+                  : (hasDedicatedMedia ? `https://vnpis.com/media/blog/${metadata.slug}.${metadata.mediaExt}` : 'https://vnpis.com/images/inanvnpis-logo.png'),
                 "author": {
                   "@type": "Organization",
-                  "name": "Công ty TNHH VNPIS"
+                  "name": metadata.author || "Công ty TNHH VNPIS",
+                  "url": "https://vnpis.com"
                 },
                 "publisher": {
                   "@type": "Organization",
                   "name": "Công ty TNHH VNPIS",
+                  "url": "https://vnpis.com",
                   "logo": {
                     "@type": "ImageObject",
                     "url": "https://vnpis.com/images/inanvnpis-logo.png"
@@ -185,6 +192,40 @@ export async function BlogPostContainer({
                   "@id": pageUrl
                 }
               },
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Trang chủ",
+                    "item": "https://vnpis.com"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": contentType === 'articles' ? "Kiến thức & Giải pháp" : "Giải pháp in công nghiệp",
+                    "item": contentType === 'articles' ? "https://vnpis.com/blog" : "https://vnpis.com/solutions"
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": metadata.title,
+                    "item": pageUrl
+                  }
+                ]
+              },
+              ...(Array.isArray(metadata.faqs) && metadata.faqs.length > 0 ? [{
+                "@type": "FAQPage",
+                "mainEntity": metadata.faqs.map((faq: { q: string; a: string }) => ({
+                  "@type": "Question",
+                  "name": faq.q,
+                  "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": faq.a
+                  }
+                }))
+              }] : []),
               ...(metadata.mediaExt === 'mp4' ? [{
                 "@type": "VideoObject",
                 "name": metadata.title,

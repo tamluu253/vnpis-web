@@ -43,6 +43,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const coreServices = [
+    '/solutions/pad-printing',
+    '/solutions/screen-printing',
+    '/solutions/uv-single-pass-printing',
+    '/solutions/variable-data-printing',
+    '/solutions/industrial-coding',
+    '/services/pad-printing-service',
+    '/services/screen-printing-service',
     '/products',
     '/products/printheads',
     '/products/printheads/brother-gtx',
@@ -79,8 +86,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const serviceEntries: MetadataRoute.Sitemap = coreServices.map((path) => ({
     url: `${DOMAIN}${path}`,
     lastModified: new Date(),
-    changeFrequency: 'weekly',
-    priority: 0.9,
+    changeFrequency: path === '/solutions/pad-printing' ? 'daily' : 'weekly',
+    priority: path === '/solutions/pad-printing' ? 0.95 : 0.9,
   }));
 
   const allEntries: MetadataRoute.Sitemap = [
