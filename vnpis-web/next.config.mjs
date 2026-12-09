@@ -37,6 +37,22 @@ const nextConfig = {
         source: '/api/hrm/:path*',
         headers: noIndexHeaders,
       },
+      {
+        source: '/pos',
+        headers: noIndexHeaders,
+      },
+      {
+        source: '/pos/:path*',
+        headers: noIndexHeaders,
+      },
+      {
+        source: '/api/pos/:path*',
+        headers: noIndexHeaders,
+      },
+      {
+        source: '/api/mbbank/:path*',
+        headers: noIndexHeaders,
+      },
     ];
   },
   async redirects() {
