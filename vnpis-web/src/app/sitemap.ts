@@ -50,6 +50,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/solutions/industrial-coding',
     '/services/pad-printing-service',
     '/services/screen-printing-service',
+    '/services/3d-printing-jig',
     '/products',
     '/products/printheads',
     '/products/printheads/brother-gtx',

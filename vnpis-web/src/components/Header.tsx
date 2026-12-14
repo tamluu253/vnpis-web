@@ -92,6 +92,7 @@ export default function Header() {
         { name: 'Variable Data Printing', href: '/services/variable-data-printing' },
         { name: 'Pad Printing Service', href: '/services/pad-printing-service' },
         { name: 'Screen Printing Service', href: '/services/screen-printing-service' },
+        { name: 'In 3D Đồ Gá (Jig)', href: '/services/3d-printing-jig' },
         { name: 'Machine Rental', href: '/services/machine-rental' },
         { name: 'Machine Repair', href: '/services/machine-repair' },
         { name: 'Color Management', href: '/services/color-management' },
