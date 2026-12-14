@@ -2,6 +2,7 @@ import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
 import { remark } from 'remark'
+import remarkGfm from 'remark-gfm'
 import html from 'remark-html'
 
 const contentDirectory = path.join(process.cwd(), 'content')
@@ -71,6 +72,6 @@ export function getAllPosts(fields: string[] = []) {
 }
 
 export async function markdownToHtml(markdown: string) {
-  const result = await remark().use(html).process(markdown)
-  return result.toString()
+  const result = await remark().use(remarkGfm).use(html, { sanitize: false }).process(markdown)
+  return result.toString().replace(/<table([\s\S]*?)<\/table>/gi, '<div class="overflow-x-auto my-6"><table$1</table></div>')
 }

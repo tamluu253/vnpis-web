@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 import { remark } from 'remark';
+import remarkGfm from 'remark-gfm';
 import html from 'remark-html';
 
 export interface BaseMetadata {
@@ -113,12 +114,14 @@ export async function getDocumentBySlug<T = BaseMetadata>(
   // Dùng gray-matter để parse phần frontmatter và content
   const matterResult = matter(fileContents);
   
-  // Dùng remark để convert markdown sang HTML
+  // Dùng remark + remark-gfm để convert markdown (bao gồm bảng biểu GFM) sang HTML
   const processedContent = await remark()
+    .use(remarkGfm)
     .use(html, { sanitize: false }) // Disable sanitize để cho phép render HTML nhúng nếu cần
     .process(matterResult.content);
     
-  const contentHtml = processedContent.toString();
+  let contentHtml = processedContent.toString();
+  contentHtml = contentHtml.replace(/<table([\s\S]*?)<\/table>/gi, '<div class="overflow-x-auto my-6"><table$1</table></div>');
   
   let mediaExt: string | null = null;
   const mediaDir = path.join(process.cwd(), 'public', 'media', 'blog');
