@@ -117,7 +117,7 @@ export default function Home() {
             </Link>
 
             {/* 6. Printing Service */}
-            <Link href="/services/variable-data-printing" className="group p-8 bg-slate-50 border border-slate-100 rounded-2xl hover:border-yellow-500 hover:shadow-2xl transition-all duration-300 relative overflow-hidden flex flex-col">
+            <Link href="/solutions/variable-data-printing" className="group p-8 bg-slate-50 border border-slate-100 rounded-2xl hover:border-yellow-500 hover:shadow-2xl transition-all duration-300 relative overflow-hidden flex flex-col">
               <div className="w-14 h-14 bg-yellow-100 text-yellow-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <Settings className="w-7 h-7" />
               </div>

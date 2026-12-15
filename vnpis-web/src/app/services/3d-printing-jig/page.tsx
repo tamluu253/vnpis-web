@@ -683,7 +683,7 @@ export default function ThreeDPrintingJigServicePage() {
               {
                 title: 'Dịch Vụ Gia Công In Pad',
                 desc: 'Nhận in gia công trực tiếp tại xưởng VNPIS với độ bám dính cao.',
-                href: '/services/pad-printing-service',
+                href: '/dich-vu-in-gia-cong',
               },
               {
                 title: 'Dịch Vụ Gia Công In Lụa',

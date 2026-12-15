@@ -73,6 +73,156 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/services/pad-printing-service',
+        destination: '/dich-vu-in-gia-cong',
+        permanent: true,
+      },
+      {
+        source: '/services/variable-data-printing',
+        destination: '/solutions/variable-data-printing',
+        permanent: true,
+      },
+      {
+        source: '/services/variable-data-service',
+        destination: '/solutions/variable-data-printing',
+        permanent: true,
+      },
+      {
+        source: '/services/qr-printing',
+        destination: '/in-ky-thuat-so',
+        permanent: true,
+      },
+      {
+        source: '/services/qr-printing-service',
+        destination: '/in-ky-thuat-so',
+        permanent: true,
+      },
+      {
+        source: '/services/industrial-printing',
+        destination: '/dich-vu-in-gia-cong',
+        permanent: true,
+      },
+      {
+        source: '/services/uv-printing-service',
+        destination: '/solutions/uv-single-pass-printing',
+        permanent: true,
+      },
+      {
+        source: '/services/consulting',
+        destination: '/contact',
+        permanent: true,
+      },
+      {
+        source: '/products/pad-printing/inks',
+        destination: '/products/consumables/muc-in',
+        permanent: true,
+      },
+      {
+        source: '/products/pad-printing/machines',
+        destination: '/products/pad-printers',
+        permanent: true,
+      },
+      {
+        source: '/products/pad-printing/pads',
+        destination: '/products/consumables/dau-in-silicone',
+        permanent: true,
+      },
+      {
+        source: '/products/pad-printing/plates',
+        destination: '/products/consumables/khuon-in',
+        permanent: true,
+      },
+      {
+        source: '/products/pad-screen-machines',
+        destination: '/products/pad-printers',
+        permanent: true,
+      },
+      {
+        source: '/products/pad-screen-supplies',
+        destination: '/products/consumables',
+        permanent: true,
+      },
+      {
+        source: '/products/cij-inks',
+        destination: '/products/cij-ink',
+        permanent: true,
+      },
+      {
+        source: '/products/cij-inks/:brand',
+        destination: '/products/cij-ink',
+        permanent: true,
+      },
+      {
+        source: '/products/tij-inks',
+        destination: '/products/tij-ink',
+        permanent: true,
+      },
+      {
+        source: '/products/epson-printheads',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/ricoh-printheads',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/printheads/epson-i3200',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/printheads/ricoh-gen5',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/printheads/ricoh-gen6',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/printheads/kodak-s5',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/printheads/kodak-s10',
+        destination: '/products/printheads',
+        permanent: true,
+      },
+      {
+        source: '/products/uv-printers/ct11',
+        destination: '/products/uv-printers',
+        permanent: true,
+      },
+      {
+        source: '/products/uv-printers/ct21',
+        destination: '/products/uv-printers',
+        permanent: true,
+      },
+      {
+        source: '/products/barcode-readers',
+        destination: '/solutions/variable-data-printing',
+        permanent: true,
+      },
+      {
+        source: '/products/laser-printers',
+        destination: '/solutions/industrial-coding',
+        permanent: true,
+      },
+      {
+        source: '/resources',
+        destination: '/documents',
+        permanent: true,
+      },
+      {
+        source: '/resources/:path*',
+        destination: '/documents',
+        permanent: true,
+      },
+      {
         source: '/blog/may-in-tampon-1-mau-gia-re-in-ly-nhua',
         destination: '/blog/may-in-tampon-1-mau-gia-re-da-nang-cho-moi-chat-lieu',
         permanent: true,
@@ -1128,11 +1278,6 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: '/products/consumables/inks',
-        destination: '/products/consumables/muc-in',
-        permanent: true,
-      },
-      {
         source: '/products/consumables/pads',
         destination: '/products/consumables/dau-in-silicone',
         permanent: true,
@@ -1145,16 +1290,6 @@ const nextConfig = {
       {
         source: '/products/consumables/additives',
         destination: '/products/consumables/phu-gia-dung-moi',
-        permanent: true,
-      },
-      {
-        source: '/in-tampon/hj',
-        destination: '/products/pad-printers/hj',
-        permanent: true,
-      },
-      {
-        source: '/in-tampon/mc',
-        destination: '/products/pad-printers/mc',
         permanent: true,
       },
       {

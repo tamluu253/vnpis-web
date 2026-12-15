@@ -7,7 +7,8 @@ import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 export const dynamicParams = true;
 
 export function generateStaticParams() {
-  return [];
+  const slugs = getAllSlugs('case-studies');
+  return slugs.map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {

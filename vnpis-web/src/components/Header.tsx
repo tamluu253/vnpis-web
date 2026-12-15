@@ -83,14 +83,15 @@ export default function Header() {
         { name: 'Printheads', href: '/products/printheads' },
         { name: 'Cốc Mực & Vòng Gạt Mực', href: '/products/consumables/coc-muc-vong-gat-muc' },
         { name: 'Vật Tư In Tampon & Lụa', href: '/products/consumables' },
+        { name: 'Giải Pháp DTG S.K', href: '/products/sk-dtg-solution' },
       ]
     },
     {
       name: 'Dịch Vụ',
       href: '/services',
       dropdown: [
-        { name: 'Variable Data Printing', href: '/services/variable-data-printing' },
-        { name: 'Pad Printing Service', href: '/services/pad-printing-service' },
+        { name: 'In Dữ Liệu Biến Đổi & QR', href: '/solutions/variable-data-printing' },
+        { name: 'Dịch Vụ Gia Công In Pad', href: '/dich-vu-in-gia-cong' },
         { name: 'Screen Printing Service', href: '/services/screen-printing-service' },
         { name: 'In 3D Đồ Gá (Jig)', href: '/services/3d-printing-jig' },
         { name: 'Machine Rental', href: '/services/machine-rental' },
@@ -104,8 +105,9 @@ export default function Header() {
       dropdown: [
         { name: 'Blog', href: '/blog' },
         { name: 'Case Study', href: '/case-studies' },
+        { name: 'Sổ Tay 50 Sự Cố In Pad', href: '/so-tay-in-pad' },
         { name: 'Video', href: '/videos' },
-        { name: 'Downloads', href: '/resources/download' },
+        { name: 'Tài Liệu & Catalog', href: '/documents' },
         { name: 'FAQ', href: '/faq' },
       ],
     },

@@ -1,5 +1,6 @@
 export const dynamicParams = true;
 import React from 'react';
+import Link from 'next/link';
 import { BookOpen, Sparkles, ShieldCheck, Printer, Tag } from 'lucide-react';
 import BlogList from '@/components/BlogList';
 import { getAllDocumentsMeta } from '@/lib/mdx';
@@ -49,6 +50,34 @@ export default function BlogIndex() {
       {/* Main Content */}
       <div className="container mx-auto px-4 max-w-7xl">
         <BlogList initialData={blogData} />
+
+        {/* Full SSR Crawlable Index for Googlebot & Quick Navigation */}
+        <section
+          aria-label="Danh mục toàn bộ bài viết kỹ thuật VNPIS"
+          className="mt-20 bg-white rounded-3xl border border-slate-200 p-8 md:p-10 shadow-sm"
+        >
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-6 pb-4 border-b border-slate-100">
+            <h2 className="text-xl md:text-2xl font-extrabold text-slate-900">
+              Danh Mục Toàn Bộ {blogData.length} Bài Viết Kỹ Thuật In Công Nghiệp
+            </h2>
+            <span className="text-xs font-semibold text-slate-500">
+              Tra cứu nhanh theo tiêu đề bài viết
+            </span>
+          </div>
+          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2.5 text-sm">
+            {blogData.map((post: any) => (
+              <li key={post.slug} className="truncate">
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="text-slate-700 hover:text-blue-600 hover:underline transition-colors"
+                  title={post.title}
+                >
+                  • {post.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </main>
   );

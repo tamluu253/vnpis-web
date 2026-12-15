@@ -39,7 +39,8 @@ export default function Footer() {
               <li><Link href="/solutions/pad-printing" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Pad Printing</Link></li>
               <li><Link href="/solutions/screen-printing" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Screen Printing</Link></li>
               <li><Link href="/services/3d-printing-jig" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> In 3D Đồ Gá (Jig) In Pad &amp; Lụa</Link></li>
-              <li><Link href="/services/pad-printing-service" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Dịch vụ in gia công</Link></li>
+              <li><Link href="/dich-vu-in-gia-cong" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Dịch vụ in gia công</Link></li>
+              <li><Link href="/so-tay-in-pad" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Sổ tay 50 sự cố In Pad</Link></li>
             </ul>
           </div>
 
@@ -50,6 +51,7 @@ export default function Footer() {
               <li><Link href="/products/pad-printers" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Máy in tampon 1 màu</Link></li>
               <li><Link href="/products/uv-printers" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> UV Printer</Link></li>
               <li><Link href="/products/cij-ink" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> CIJ Ink</Link></li>
+              <li><Link href="/products/sk-dtg-solution" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Giải pháp DTG S.K</Link></li>
               <li><Link href="/products/consumables/coc-muc-vong-gat-muc" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Cốc mực, vòng gạt, tấm lót</Link></li>
               <li><Link href="/products/consumables" className="hover:text-blue-400 transition-colors flex items-center"><ArrowRight className="w-3 h-3 mr-2" /> Vật tư in tampon & in lụa</Link></li>
             </ul>

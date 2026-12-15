@@ -169,10 +169,9 @@ export function getAllDocumentsMeta<T = BaseMetadata>(contentType: string): T[] 
   
   // Sắp xếp theo ngày giảm dần (mới nhất lên trước)
   return documents.sort((a, b) => {
-    if ((a as any).date < (b as any).date) {
-      return 1;
-    } else {
-      return -1;
-    }
+    const timeA = (a as any).date ? new Date((a as any).date).getTime() : 0;
+    const timeB = (b as any).date ? new Date((b as any).date).getTime() : 0;
+    if (timeB !== timeA) return timeB - timeA;
+    return String((a as any).slug || '').localeCompare(String((b as any).slug || ''));
   });
 }

@@ -73,7 +73,7 @@ const solutionEcosystems = [
     badge: 'TRUY XUẤT & ĐỊNH DANH SỐ',
     title: 'Hệ Thống Đọc Barcode & Chip RFID',
     description: 'Thiết bị đọc mã vạch công nghiệp, máy quét 1D/2D tốc độ cao trên băng tải và giải pháp nhận diện RFID tự động cho nhà máy thông minh (Smart Factory).',
-    href: '/products/barcode-readers',
+    href: '/solutions/variable-data-printing',
     icon: <ScanLine className="w-10 h-10 text-amber-500" />,
     highlights: ['Máy quét cố định băng chuyền', 'Cổng đọc RFID kho', 'Truy xuất nguồn gốc', 'Tích hợp ERP/MES']
   },
@@ -81,7 +81,7 @@ const solutionEcosystems = [
     badge: 'CÔNG NGHỆ ĐỘT PHÁ',
     title: 'Máy Khắc Laser Tốc Độ Cao',
     description: 'Giải pháp khắc laser Fiber, CO2, UV vĩnh viễn trên kim loại, linh kiện bán dẫn, nhựa chịu nhiệt, chống hàng giả và truy vết số serial nhảy.',
-    href: '/products/laser-printers',
+    href: '/solutions/industrial-coding',
     icon: <Zap className="w-10 h-10 text-yellow-500" />,
     highlights: ['Laser Fiber kim loại', 'Laser CO2 phi kim', 'Laser UV siêu mịn', 'Khắc date & mã QR']
   }
