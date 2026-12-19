@@ -22,17 +22,30 @@ export default function FloatingContact() {
           </div>
 
           <div className="space-y-3">
+            {/* Zalo OA Chính thức VNPIS */}
+            <div className="bg-blue-950/80 p-3 rounded-xl border border-blue-700/70 space-y-2">
+              <div className="text-xs font-extrabold text-sky-300">Zalo OA Chính Thức — CÔNG TY TNHH VNPIS</div>
+              <a
+                href="https://zalo.me/184205888524536752"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-2 px-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg text-xs flex items-center justify-center transition-colors shadow-sm"
+              >
+                <MessageCircle className="w-3.5 h-3.5 mr-1.5" /> Nhắn tin Zalo OA VNPIS (24/7)
+              </a>
+            </div>
+
             {/* Mr. Tâm */}
             <div className="bg-slate-800/80 p-3 rounded-xl border border-slate-700/80 space-y-2">
-              <div className="text-xs font-extrabold text-amber-300">Mr. Tâm (Tư vấn B2B): 0987 453 866</div>
+              <div className="text-xs font-extrabold text-amber-300">Hotline / Zalo B2B: 0987 453 866</div>
               <div className="grid grid-cols-2 gap-2">
                 <a
                   href="https://zalo.me/0987453866"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="py-2 px-2 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg text-xs flex items-center justify-center transition-colors shadow-sm"
+                  className="py-2 px-2 bg-slate-700 hover:bg-slate-600 text-white font-bold rounded-lg text-xs flex items-center justify-center transition-colors shadow-sm"
                 >
-                  <MessageCircle className="w-3.5 h-3.5 mr-1" /> Zalo Chat
+                  <MessageCircle className="w-3.5 h-3.5 mr-1" /> Zalo SĐT
                 </a>
                 <a
                   href="tel:0987453866"
@@ -60,15 +73,15 @@ export default function FloatingContact() {
         </button>
 
         <a
-          href="https://zalo.me/0987453866"
+          href="https://zalo.me/184205888524536752"
           target="_blank"
           rel="noopener noreferrer"
           className="w-14 h-14 bg-white rounded-full flex items-center justify-center shadow-xl hover:scale-105 transition-all duration-300 relative group overflow-hidden border border-slate-200"
-          aria-label="Nhắn tin Zalo"
+          aria-label="Nhắn tin Zalo OA CÔNG TY TNHH VNPIS"
         >
-          <img src="/images/zalo-icon.svg" alt="Zalo" className="w-9 h-9 object-contain" />
+          <img src="/images/zalo-icon.svg" alt="Zalo OA VNPIS" className="w-9 h-9 object-contain" />
           <span className="absolute right-16 bg-slate-900 text-white px-3 py-1.5 rounded-xl text-xs font-bold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none shadow-lg">
-            Chat Zalo
+            Chat Zalo OA VNPIS
           </span>
         </a>
       </div>

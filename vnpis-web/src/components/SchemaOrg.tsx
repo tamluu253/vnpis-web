@@ -22,6 +22,7 @@ export default function SchemaOrg() {
           "addressCountry": "VN"
         },
         "sameAs": [
+          "https://zalo.me/184205888524536752",
           "https://zalo.me/0987453866"
         ]
       },

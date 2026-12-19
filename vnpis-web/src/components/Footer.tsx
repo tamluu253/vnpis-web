@@ -17,15 +17,30 @@ export default function Footer() {
             <p className="mb-6 text-sm leading-relaxed text-slate-400">
               VNPIS là nhà cung cấp hàng đầu về Giải pháp In Công nghiệp, Máy in tampon 1 màu, In Dữ liệu Biến đổi, Mã QR và Tự động hóa cho các nhà máy sản xuất tại Việt Nam.
             </p>
-            <div className="flex space-x-4">
+            <div className="flex flex-wrap gap-3">
+              <a
+                href="https://zalo.me/184205888524536752"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Zalo OA chính thức CÔNG TY TNHH VNPIS"
+                className="px-3.5 h-10 rounded-full bg-blue-600 text-white flex items-center justify-center hover:bg-blue-500 transition-colors text-xs font-bold shadow-sm"
+              >
+                Zalo OA
+              </a>
+              <a
+                href="https://zalo.me/0987453866"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Zalo Hotline 0987 453 866"
+                className="px-3 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors text-xs font-bold"
+              >
+                Zalo SĐT
+              </a>
               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors text-sm font-bold">
                 FB
               </a>
               <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-red-600 hover:text-white transition-colors text-sm font-bold">
                 YT
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-blue-500 hover:text-white transition-colors text-sm font-bold">
-                IN
               </a>
             </div>
           </div>
