@@ -1,0 +1,79 @@
+{
+  "campaign": "3D Printing Jig for Pad & Screen Printing (vnpis.com)",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "publishTime": "09:00",
+  "posts": [
+    {
+      "order": 3,
+      "slug": "khac-phuc-lech-hinh-in-pad-be-mat-cong-bang-jig-3d",
+      "file": "khac-phuc-lech-hinh-in-pad-be-mat-cong-bang-jig-3d.md",
+      "title": "Khắc Phục Lỗi Lệch Hình, Nhòe Mực Khi In Pad Bề Mặt Cong Nhờ Đồ Gá In 3D Ôm Khít",
+      "publishDate": "2026-12-22",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 4,
+      "slug": "vat-lieu-in-3d-do-ga-khang-dung-moi-muc-in",
+      "file": "vat-lieu-in-3d-do-ga-khang-dung-moi-muc-in.md",
+      "title": "Chọn Vật Liệu In 3D Làm Đồ Gá Kháng Dung Môi Mực In: PETG, PA-CF, TPU Hay SLS PA12?",
+      "publishDate": "2026-12-24",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 5,
+      "slug": "khuon-ga-in-lua-phang-chai-tron-in-3d",
+      "file": "khuon-ga-in-lua-phang-chai-tron-in-3d.md",
+      "title": "Thiết Kế Khuôn Gá In Lụa Phẳng & Chai Tròn In 3D: Chống Xê Dịch & Chồng Màu Chuẩn Xác",
+      "publishDate": "2026-12-29",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 6,
+      "slug": "bao-gia-in-3d-do-ga-jig-tphcm",
+      "file": "bao-gia-in-3d-do-ga-jig-tphcm.md",
+      "title": "Báo Giá Dịch Vụ In 3D Đồ Gá (Jig) Mới Nhất 2027 & Cách Tính Chi Phí Tiết Kiệm 50%",
+      "publishDate": "2026-12-31",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 7,
+      "slug": "scan-3d-nguoc-lam-do-ga-tu-mau-that",
+      "file": "scan-3d-nguoc-lam-do-ga-tu-mau-that.md",
+      "title": "Không Có File 3D (STEP/STL)? Quy Trình Scan 3D Ngược Từ Mẫu Thật Để Làm Đồ Gá Trong 48h",
+      "publishDate": "2027-01-05",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 8,
+      "slug": "do-ga-in-3d-dem-tpu-chong-tray-vo-my-pham",
+      "file": "do-ga-in-3d-dem-tpu-chong-tray-vo-my-pham.md",
+      "title": "Bí Quyết In 3D Đồ Gá Đệm TPU Chống Trầy Xước Cho Vỏ Mỹ Phẩm Bóng & Linh Kiện Xi Mạ",
+      "publishDate": "2027-01-07",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 9,
+      "slug": "tang-nang-suat-may-in-pad-do-ga-da-hoc-mam-xoay",
+      "file": "tang-nang-suat-may-in-pad-do-ga-da-hoc-mam-xoay.md",
+      "title": "Tăng Gấp Đôi Năng Suất Máy In Pad Nhờ Đồ Gá Đa Hốc (Multi-Cavity) & Mâm Xoay In 3D",
+      "publishDate": "2027-01-12",
+      "status": "scheduled",
+      "publishedAt": null
+    },
+    {
+      "order": 10,
+      "slug": "case-study-in-3d-16-do-ga-in-pad-nha-may-fdi",
+      "file": "case-study-in-3d-16-do-ga-in-pad-nha-may-fdi.md",
+      "title": "Case Study Thực Tế: Chế Tạo Bộ 16 Đồ Gá In Pad & In Lụa Bằng In 3D Trong 36 Giờ Cho Nhà Máy FDI",
+      "publishDate": "2027-01-14",
+      "status": "scheduled",
+      "publishedAt": null
+    }
+  ]
+}
