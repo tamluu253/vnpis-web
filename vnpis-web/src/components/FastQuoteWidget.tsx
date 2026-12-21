@@ -2,6 +2,8 @@
 
 import React, { useState } from 'react';
 import { Send, CheckCircle2, Zap, Clock, ShieldCheck, MapPin } from 'lucide-react';
+import { findCatalogItemByPath } from '@/data/remarketing-catalog';
+import { trackLeadConversion } from '@/lib/remarketing';
 
 export default function FastQuoteWidget({ currentTitle }: { currentTitle?: string }) {
   const [category, setCategory] = useState('Máy in Tampon');
@@ -13,6 +15,15 @@ export default function FastQuoteWidget({ currentTitle }: { currentTitle?: strin
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!phone) return;
+
+    // Bắn sự kiện chuyển đổi Lead cho Google Ads / GA4 / Meta Pixel
+    const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
+    trackLeadConversion({
+      method: 'fast_quote_form',
+      item: findCatalogItemByPath(currentPath),
+      label: `${category}${currentTitle ? ` - ${currentTitle}` : ''}`,
+      pathname: currentPath,
+    });
 
     // Create Zalo message link
     const message = `Chào VNPIS, tôi tên là ${name || 'Khách hàng'}, SĐT: ${phone}. Cần tư vấn: [${category}] ${note ? `- Yêu cầu: ${note}` : ''} ${currentTitle ? `(Từ bài viết: ${currentTitle})` : ''}`;

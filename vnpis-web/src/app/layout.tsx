@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import FloatingContact from '@/components/lead-gen/FloatingContact';
 import GoogleTranslate from '@/components/GoogleTranslate';
 import SchemaOrg from '@/components/SchemaOrg';
+import RemarketingTracker from '@/components/RemarketingTracker';
 import { Plus_Jakarta_Sans } from 'next/font/google';
 import Script from 'next/script';
 
@@ -27,10 +28,12 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const googleAdsId = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID || '';
+
   return (
     <html lang="vi" className="scroll-smooth">
       <head>
-        {/* Google Analytics GA4 cho vnpis.com (G-HGXR16B0NE & G-PGSS2ZC0NZ) */}
+        {/* Google Analytics GA4 & Google Ads Dynamic Remarketing cho vnpis.com */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-HGXR16B0NE"
           strategy="afterInteractive"
@@ -43,6 +46,7 @@ export default function RootLayout({
             gtag('config', 'G-HGXR16B0NE');
             gtag('config', 'G-PGSS2ZC0NZ');
             gtag('config', 'G-Y2MV182611');
+            ${googleAdsId ? `gtag('config', '${googleAdsId}', { allow_enhanced_conversions: true });` : ''}
           `}
         </Script>
 
@@ -64,6 +68,7 @@ export default function RootLayout({
       </head>
       <body className={`${fontMain.variable} font-sans flex flex-col min-h-screen bg-slate-50 text-slate-900 antialiased`}>
         <SchemaOrg />
+        <RemarketingTracker />
         <GoogleTranslate />
         <Header />
         <main className="flex-grow pt-20 lg:pt-24">
