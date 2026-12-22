@@ -36,7 +36,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy In Công Nghiệp',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 450000000,
-    image: '/images/products/uv-roll-inspection.webp',
+    image: '/images/feeds/uv-roll-inspection.jpg',
     keywords: 'máy in uv single pass; máy in qr code tốc độ cao; máy in uv công nghiệp',
   },
   {
@@ -50,7 +50,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy In Tampon',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 35000000,
-    image: '/images/machinery/pad-printer-se-125b-closed-cup-vnpis.jpg',
+    image: '/images/feeds/pad-printer-se-125b-closed-cup-vnpis.jpg',
     keywords: 'máy in tampon; máy in pad; máy in cốc mực kín; máy in trên nhựa',
   },
   {
@@ -63,7 +63,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy In Tampon',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 32000000,
-    image: '/images/pad-printers/hj/hj_catalog_img_1.jpg',
+    image: '/images/feeds/hj_catalog_img_1.jpg',
     keywords: 'máy in tampon hj; máy in pad hj; máy in tampon tự động',
   },
   {
@@ -76,7 +76,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy In Tampon',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 48000000,
-    image: '/images/pad-printers/sj/h168.webp',
+    image: '/images/feeds/h168.jpg',
     keywords: 'máy in tampon sj; máy in tampon nhiều màu; máy in pad công nghiệp',
   },
   {
@@ -89,7 +89,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy In Tampon',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 28000000,
-    image: '/images/machinery/pad-printer-se-125b-closed-cup-vnpis.jpg',
+    image: '/images/feeds/pad-printer-se-125b-closed-cup-vnpis.jpg',
     keywords: 'máy in tampon mc; máy in pad giá xưởng; máy in logo quà tặng',
   },
   {
@@ -103,7 +103,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy In Lụa',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 42000000,
-    image: '/images/machinery/flatbed-vacuum-screen-printer-vnpis.jpg',
+    image: '/images/feeds/flatbed-vacuum-screen-printer-vnpis.jpg',
     keywords: 'máy in lụa phẳng; máy in lụa tròn; máy in lụa công nghiệp',
   },
   {
@@ -117,7 +117,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Máy Ép Nhũ',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 38000000,
-    image: '/images/machinery/vnpis-industrial-printing-solutions-showcase.jpg',
+    image: '/images/feeds/vnpis-industrial-printing-solutions-showcase.jpg',
     keywords: 'máy ép nhũ nóng; máy ép kim công nghiệp; máy ép nhũ nắp mỹ phẩm',
   },
 
@@ -133,7 +133,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Mực In CIJ',
     formattedPrice: 'Giá sỉ B2B',
     numericPrice: 850000,
-    image: '/images/bolijie/tests/bolijie_date_coding_samples_01.webp',
+    image: '/images/feeds/bolijie_date_coding_samples_01.jpg',
     keywords: 'mực in cij; mực máy in date; mực videojet; mực domino; mực hitachi',
   },
   {
@@ -147,7 +147,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Mực In TIJ',
     formattedPrice: 'Giá sỉ B2B',
     numericPrice: 950000,
-    image: '/images/consumables/henkey-industrial-inks-tij-cartridges.jpg',
+    image: '/images/feeds/henkey-industrial-inks-tij-cartridges.jpg',
     keywords: 'hộp mực tij; mực tij 2.5; mực in date cầm tay; mực khô nhanh',
   },
   {
@@ -161,7 +161,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Mực In Công Nghiệp',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 1200000,
-    image: '/images/consumables/henkey-industrial-inks-tij-cartridges.jpg',
+    image: '/images/feeds/henkey-industrial-inks-tij-cartridges.jpg',
     keywords: 'mực in tampon; mực in lụa; mực ruco đức; mực in nhựa pp pe; mực en71',
   },
   {
@@ -175,7 +175,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Mực In Đặc Chủng',
     formattedPrice: 'Test mẫu miễn phí',
     numericPrice: 1500000,
-    image: '/images/bolijie/tests/bolijie_invisible_green_uv_security_03.webp',
+    image: '/images/feeds/bolijie_invisible_green_uv_security_03.jpg',
     keywords: 'mực in đặc chủng; mực chống giả uv; mực kháng cồn; mực chịu nhiệt',
   },
 
@@ -191,7 +191,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Đầu In Công Nghiệp',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 18500000,
-    image: '/images/machinery/industrial-uv-single-pass-corrugated-vnpis.jpg',
+    image: '/images/feeds/industrial-uv-single-pass-corrugated-vnpis.jpg',
     keywords: 'đầu in công nghiệp; đầu phun ricoh gen6; đầu phun epson i3200; đầu in brother gtx',
   },
   {
@@ -205,7 +205,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Đầu In Công Nghiệp',
     formattedPrice: 'Đổi cũ lấy mới',
     numericPrice: 25000000,
-    image: '/images/machinery/vnpis-industrial-printing-solutions-showcase.jpg',
+    image: '/images/feeds/vnpis-industrial-printing-solutions-showcase.jpg',
     keywords: 'đầu in brother gtx; đầu in gtxpro; sửa đầu in brother dtg',
   },
   {
@@ -219,7 +219,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Đầu In Công Nghiệp',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 42000000,
-    image: '/images/machinery/industrial-uv-single-pass-corrugated-vnpis.jpg',
+    image: '/images/feeds/industrial-uv-single-pass-corrugated-vnpis.jpg',
     keywords: 'đầu phun ricoh gen6; đầu in ricoh gen5; mh5320; mh5420',
   },
   {
@@ -233,7 +233,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Đầu In Công Nghiệp',
     formattedPrice: 'Liên hệ báo giá',
     numericPrice: 16500000,
-    image: '/images/machinery/vnpis-industrial-printing-solutions-showcase.jpg',
+    image: '/images/feeds/vnpis-industrial-printing-solutions-showcase.jpg',
     keywords: 'đầu phun epson i3200; epson i3200 u1; epson i3200 a1; đầu in dtf',
   },
 
@@ -249,7 +249,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Vật Tư In Ấn',
     formattedPrice: 'Giá xưởng B2B',
     numericPrice: 450000,
-    image: '/images/pad-printing-cups.webp',
+    image: '/images/feeds/pad-printing-cups.jpg',
     keywords: 'cục pad silicone; vòng gạt mực gốm; bản kẽm in tampon; cốc mực máy in pad',
   },
 
@@ -265,7 +265,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Dịch Vụ Gia Công',
     formattedPrice: 'Test mẫu miễn phí',
     numericPrice: 5000000,
-    image: '/images/pad-printing-cups.webp',
+    image: '/images/feeds/pad-printing-cups.jpg',
     keywords: 'gia công in tampon; xưởng in tampon tphcm; in logo trên nhựa cong',
   },
   {
@@ -279,7 +279,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Dịch Vụ Gia Công',
     formattedPrice: 'Báo giá nhanh 5 phút',
     numericPrice: 5000000,
-    image: '/images/screen-printing-bags.webp',
+    image: '/images/feeds/screen-printing-bags.jpg',
     keywords: 'gia công in lụa; xưởng in lụa công nghiệp; in lụa chai lọ mỹ phẩm',
   },
   {
@@ -293,7 +293,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Giải Pháp In Ấn',
     formattedPrice: 'Tư vấn miễn phí',
     numericPrice: 15000000,
-    image: '/images/qr-code-printing.webp',
+    image: '/images/feeds/qr-code-printing.jpg',
     keywords: 'in dữ liệu biến đổi; in qr code nhảy số; in barcode chống giả',
   },
   {
@@ -307,7 +307,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Dịch Vụ Kỹ Thuật',
     formattedPrice: 'Từ 300.000đ/bộ',
     numericPrice: 500000,
-    image: '/images/services/3d-printing-pad-jig.jpg',
+    image: '/images/feeds/3d-printing-pad-jig.jpg',
     keywords: 'in 3d đồ gá jig; làm jig in tampon; đồ gá in lụa',
   },
   {
@@ -321,7 +321,7 @@ export const REMARKETING_CATALOG: RemarketingProduct[] = [
     category: 'Dịch Vụ Kỹ Thuật',
     formattedPrice: 'Khảo sát tận nơi',
     numericPrice: 2000000,
-    image: '/images/machinery/vnpis-industrial-printing-solutions-showcase.jpg',
+    image: '/images/feeds/vnpis-industrial-printing-solutions-showcase.jpg',
     keywords: 'sửa máy in công nghiệp; cho thuê máy in date; bảo trì máy in tampon',
   },
 ];
