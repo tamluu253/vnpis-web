@@ -71,6 +71,55 @@ export default function PrintheadsPage() {
           </div>
         </div>
 
+        {/* Featured Banner: VNPIS Lab Printhead Rescue (cuuhodauin.com) */}
+        <div className="bg-amber-50 border border-amber-200 rounded-3xl p-6 md:p-8 shadow-sm mb-12">
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div className="max-w-3xl">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold uppercase tracking-wider mb-3">
+                VNPIS Lab • No Cure – No Pay
+              </span>
+              <h2 className="text-xl md:text-2xl font-black text-slate-900 mb-2">
+                Đầu In Bị Nghẹt Tắc, Đứt Tia? Tham Khảo Dịch Vụ Cứu Hộ Đầu In Tiết Kiệm 80–90% Chi Phí
+              </h2>
+              <p className="text-slate-600 text-sm md:text-base leading-relaxed mb-4">
+                Trước khi thay mới đầu phun đắt đỏ, trung tâm chuyên biệt <strong>VNPIS Lab (cuuhodauin.com)</strong> hỗ trợ soi kính hiển vi 4K, đo trở kháng Piezo miễn phí và phục hồi 90%–98% tia in cho các dòng đầu phun công nghiệp:
+              </p>
+              <div className="flex flex-wrap gap-2 text-xs font-bold">
+                <a href="https://www.cuuhodauin.com/dich-vu/cuu-ho-dau-in-ricoh-gen5-gen6" target="_blank" rel="noopener" className="px-3 py-1.5 bg-white border border-amber-200 text-slate-800 rounded-lg hover:border-amber-500 hover:text-amber-700 transition-colors">
+                  Cứu hộ Ricoh Gen5 / Gen6
+                </a>
+                <a href="https://www.cuuhodauin.com/dich-vu/cuu-ho-dau-in-kyocera-kj4a-kj4b" target="_blank" rel="noopener" className="px-3 py-1.5 bg-white border border-amber-200 text-slate-800 rounded-lg hover:border-amber-500 hover:text-amber-700 transition-colors">
+                  Cứu hộ Kyocera KJ4A / KJ4B
+                </a>
+                <a href="https://www.cuuhodauin.com/dich-vu/cuu-ho-dau-in-epson-i3200-dx5" target="_blank" rel="noopener" className="px-3 py-1.5 bg-white border border-amber-200 text-slate-800 rounded-lg hover:border-amber-500 hover:text-amber-700 transition-colors">
+                  Cứu hộ Epson I3200 / DX5
+                </a>
+                <a href="https://www.cuuhodauin.com/dich-vu/thong-bec-phun-cij-tij" target="_blank" rel="noopener" className="px-3 py-1.5 bg-white border border-amber-200 text-slate-800 rounded-lg hover:border-amber-500 hover:text-amber-700 transition-colors">
+                  Thông béc phun CIJ &amp; TIJ
+                </a>
+              </div>
+            </div>
+            <div className="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
+              <a
+                href="https://www.cuuhodauin.com/dich-vu"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center justify-center px-5 py-3 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-xl text-sm transition-colors"
+              >
+                Xem Dịch Vụ Cứu Hộ Đầu In <ArrowRight className="w-4 h-4 ml-1.5" />
+              </a>
+              <a
+                href="https://www.cuuhodauin.com/bang-gia"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center justify-center px-5 py-2.5 bg-white border border-amber-300 hover:bg-amber-100 text-amber-900 font-bold rounded-xl text-sm transition-colors"
+              >
+                Bảng Giá Phục Hồi Đầu In
+              </a>
+            </div>
+          </div>
+        </div>
+
         {/* Brands Listing */}
         <div className="space-y-16 mt-16">
           {printheadsData.map(brand => (

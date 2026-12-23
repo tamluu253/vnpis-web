@@ -25,10 +25,11 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://vnpis.com/services/3d-printing-jig',
   },
-  title: 'Dịch Vụ In 3D Đồ Gá (Jig) Cho In Pad & In Lụa Công Nghiệp | VNPIS',
+  title: 'Giải Pháp In 3D Đồ Gá (Jig) Cho Máy In Pad & In Lụa Công Nghiệp | VNPIS',
   description:
-    'Thiết kế & in 3D đồ gá Jig, khuôn gá định vị chuyên dụng cho máy in Pad (Tampon) và máy in Lụa công nghiệp. Dung sai ±0.1mm, vật liệu PA-CF, PETG, TPU, SLA, SLS kháng dung môi, giao nhanh 24–48h tại TP.HCM & toàn quốc.',
+    'Giải pháp in 3D đồ gá (Jig), khuôn gá định vị chuyên dụng cho máy in Pad (Tampon) và máy in Lụa công nghiệp. Dung sai ±0.1mm, nhựa kỹ thuật PA-CF, PETG, TPU, SLA, SLS kháng dung môi, giao nhanh 24–48h tại TP.HCM & toàn quốc.',
   keywords: [
+    'giải pháp in 3D đồ gá',
     'in 3D đồ gá',
     'in 3D jig',
     'đồ gá in pad',
@@ -41,7 +42,7 @@ export const metadata: Metadata = {
     'screen printing fixture 3d',
   ],
   openGraph: {
-    title: 'Dịch Vụ In 3D Đồ Gá (Jig) Chuyên Dụng Cho In Pad & In Lụa | VNPIS',
+    title: 'Giải Pháp In 3D Đồ Gá (Jig) Chuyên Dụng Cho In Pad & In Lụa | VNPIS',
     description:
       'Gia công đồ gá Jig in 3D ôm khít biên dạng sản phẩm, chống lệch hình, chịu lực ép đầu pad & kháng dung môi mực in. Giao nhanh 24–48 giờ.',
     url: 'https://vnpis.com/services/3d-printing-jig',
