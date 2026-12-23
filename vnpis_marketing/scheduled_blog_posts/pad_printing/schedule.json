@@ -1,0 +1,87 @@
+{
+  "campaign": "VNPIS Pad Printing Top-1 Google Topical Authority (6 Months)",
+  "targetHub": "https://vnpis.com/solutions/pad-printing",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "posts": [
+    {
+      "order": 1,
+      "publishDate": "2026-12-26",
+      "slug": "pad-printing-thiet-bi-y-te-in-xi-lanh-phong-sach",
+      "file": "pad-printing-thiet-bi-y-te-in-xi-lanh-phong-sach.md",
+      "title": "Pad Printing Trong Ngành Thiết Bị Y Tế: In Vạch Chia Xi-Lanh & Tiêu Chuẩn Phòng Sạch",
+      "status": "scheduled"
+    },
+    {
+      "order": 2,
+      "publishDate": "2027-01-05",
+      "slug": "pad-printing-linh-kien-dien-tu-o-to-chong-con-ipa",
+      "file": "pad-printing-linh-kien-dien-tu-o-to-chong-con-ipa.md",
+      "title": "Pad Printing Cho Linh Kiện Điện Tử & Ô Tô: In Ký Tự 0.1mm Chống Cồn IPA",
+      "status": "scheduled"
+    },
+    {
+      "order": 3,
+      "publishDate": "2027-01-18",
+      "slug": "pad-printing-tagless-in-nhan-co-ao-zdhc-level-3",
+      "file": "pad-printing-tagless-in-nhan-co-ao-zdhc-level-3.md",
+      "title": "Pad Printing Tagless (In Nhãn Cổ Áo Không Ngứa): Chuẩn ZDHC Level 3 Cho Xưởng May",
+      "status": "scheduled"
+    },
+    {
+      "order": 4,
+      "publishDate": "2027-02-01",
+      "slug": "pad-printing-do-choi-tre-em-chuan-en71-3-rohs",
+      "file": "pad-printing-do-choi-tre-em-chuan-en71-3-rohs.md",
+      "title": "Pad Printing Đồ Chơi Trẻ Em Xuất Mỹ & EU: Mực Không Halogen Chuẩn EN71-3 & RoHS",
+      "status": "scheduled"
+    },
+    {
+      "order": 5,
+      "publishDate": "2027-02-15",
+      "slug": "pad-printing-nhua-pp-pe-hdpe-pom-xu-ly-plasma-3m",
+      "file": "pad-printing-nhua-pp-pe-hdpe-pom-xu-ly-plasma-3m.md",
+      "title": "Pad Printing Trên Nhựa Khó Bám PP, PE, HDPE, POM: Xử Lý Plasma & Test 3M 5B",
+      "status": "scheduled"
+    },
+    {
+      "order": 6,
+      "publishDate": "2027-03-01",
+      "slug": "pad-printing-cao-su-nut-bam-silicone-muc-2-thanh-phan",
+      "file": "pad-printing-cao-su-nut-bam-silicone-muc-2-thanh-phan.md",
+      "title": "Pad Printing Trên Cao Su & Nút Bấm Silicone: Công Nghệ Mực 2 Thành Phần Đóng Rắn Nhiệt",
+      "status": "scheduled"
+    },
+    {
+      "order": 7,
+      "publishDate": "2027-03-15",
+      "slug": "pad-printing-chai-lo-my-pham-thuy-tinh-cong-chong-tray",
+      "file": "pad-printing-chai-lo-my-pham-thuy-tinh-cong-chong-tray.md",
+      "title": "Pad Printing Chai Lọ Mỹ Phẩm & Thủy Tinh Cong: Mực 2K Chống Trầy Xước Hóa Mỹ Phẩm",
+      "status": "scheduled"
+    },
+    {
+      "order": 8,
+      "publishDate": "2027-04-01",
+      "slug": "tu-dong-hoa-day-chuyen-pad-printing-mam-xoay-pheu-rung",
+      "file": "tu-dong-hoa-day-chuyen-pad-printing-mam-xoay-pheu-rung.md",
+      "title": "Tự Động Hóa Dây Chuyền Pad Printing: Mâm Xoay, Phễu Rung & Sấy IR Đạt 3.500 SP/Giờ",
+      "status": "scheduled"
+    },
+    {
+      "order": 9,
+      "publishDate": "2027-04-15",
+      "slug": "huong-dan-chon-ban-khac-cliche-thep-polymer-pad-printing",
+      "file": "huong-dan-chon-ban-khac-cliche-thep-polymer-pad-printing.md",
+      "title": "Hướng Dẫn Chọn Bản Khắc Cliché (Thép Dày, Thép Mỏng, Polymer) Cho Máy Pad Printing",
+      "status": "scheduled"
+    },
+    {
+      "order": 10,
+      "publishDate": "2027-05-01",
+      "slug": "checklist-bao-tri-giam-phe-pham-xuong-pad-printing",
+      "file": "checklist-bao-tri-giam-phe-pham-xuong-pad-printing.md",
+      "title": "Checklist Bảo Trì & Tối Ưu Tỷ Lệ Phế Phẩm Dưới 0.5% Cho Xưởng Pad Printing Công Nghiệp",
+      "status": "scheduled"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+name: VNPIS Pad Printing Top-1 Auto-Publish (Cloud Cron)
+
+on:
+  schedule:
+    # Chạy tự động lúc 08:00 AM (giờ Việt Nam = 01:00 UTC) mỗi Thứ 2 & Thứ 5
+    - cron: '0 1 * * 1,4'
+  workflow_dispatch: # Cho phép bấm nút chạy thủ công bất kỳ lúc nào trên GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  publish-pad-printing-seo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Configure Git Author
+        run: |
+          git config user.name "VNPIS SEO Automation Bot"
+          git config user.email "seo-bot@vnpis.com"
+
+      - name: Publish Due Pad Printing SEO Articles
+        run: |
+          node vnpis_marketing/scripts/auto_publish_pad_printing_posts.js --no-git
+
+      - name: Commit & Push Published Articles (Triggers Vercel Deploy)
+        id: git_push
+        run: |
+          if [ -n "$(git status --porcelain vnpis-web/content/articles vnpis_marketing/scheduled_blog_posts/pad_printing/schedule.json)" ]; then
+            git add vnpis-web/content/articles vnpis_marketing/scheduled_blog_posts/pad_printing/schedule.json
+            git commit -m "feat(blog): auto-publish scheduled Pad Printing SEO article via Cloud Cron"
+            git push origin main
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No due Pad Printing articles today."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Sync Sitemap to Google Search Console (GSC)
+        if: steps.git_push.outputs.pushed == 'true' && env.GA_CLIENT_EMAIL != '' && env.GA_PRIVATE_KEY != ''
+        env:
+          GA_CLIENT_EMAIL: ${{ secrets.GA_CLIENT_EMAIL }}
+          GA_PRIVATE_KEY: ${{ secrets.GA_PRIVATE_KEY }}
+        run: |
+          npm --prefix vnpis-web install googleapis --no-save
+          sleep 60
+          npm --prefix vnpis-web run gsc:sync
