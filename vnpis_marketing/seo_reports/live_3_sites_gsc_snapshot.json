@@ -1,0 +1,422 @@
+{
+  "generatedAt": "2026-12-27T13:07:08.301Z",
+  "generatedAtVN": "20:07:08 27/12/2026",
+  "period28d": "2026-11-27 -> 2026-12-25",
+  "periodPrev28d": "2026-10-30 -> 2026-11-27",
+  "period7d": "2026-12-18 -> 2026-12-25",
+  "periodPrev7d": "2026-12-11 -> 2026-12-18",
+  "sites": [
+    {
+      "name": "vnpis.com",
+      "role": "Thiết Bị, Mực & Giải Pháp B2B",
+      "connected": true,
+      "property": "https://vnpis.com/",
+      "current28d": {
+        "clicks": 112,
+        "impressions": 3069,
+        "ctr": 0.036493971977842946,
+        "position": 9.041055718475073
+      },
+      "previous28d": {
+        "clicks": 32,
+        "impressions": 1021,
+        "ctr": 0.031341821743388835,
+        "position": 14.259549461312439
+      },
+      "current7d": {
+        "clicks": 43,
+        "impressions": 1050,
+        "ctr": 0.040952380952380955,
+        "position": 9.657142857142857
+      },
+      "previous7d": {
+        "clicks": 29,
+        "impressions": 816,
+        "ctr": 0.03553921568627451,
+        "position": 9.200980392156863
+      },
+      "sitemaps": [
+        {
+          "path": "https://vnpis.com/sitemap.xml",
+          "lastSubmitted": "2026-12-26T02:45:07.267Z",
+          "warnings": 0,
+          "errors": 0,
+          "submittedUrls": 190
+        }
+      ],
+      "focusQueries": [
+        {
+          "query": "pad printing",
+          "clicks": 0,
+          "impressions": 1004,
+          "ctr": 0,
+          "position": 4.740039840637451
+        },
+        {
+          "query": "pad printing là gì",
+          "clicks": 0,
+          "impressions": 17,
+          "ctr": 0,
+          "position": 5.764705882352941
+        },
+        {
+          "query": "in tampon",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 13.75
+        },
+        {
+          "query": "bản in tampon",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 15.8
+        },
+        {
+          "query": "pad printing machine",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 11.666666666666666
+        },
+        {
+          "query": "máy in pad",
+          "clicks": 1,
+          "impressions": 2,
+          "ctr": 0.5,
+          "position": 5.5
+        },
+        {
+          "query": "in tampon là gì",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 16
+        },
+        {
+          "query": "pad printing ink",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 8.5
+        },
+        {
+          "query": "khuon in tampon",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 19
+        },
+        {
+          "query": "máy in tampon",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 12
+        },
+        {
+          "query": "pad printing silicone",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "query": "vat tu in lua",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        }
+      ],
+      "topPages": [
+        {
+          "page": "https://vnpis.com/",
+          "clicks": 10,
+          "impressions": 118,
+          "ctr": 0.0847457627118644,
+          "position": 4.788135593220339
+        },
+        {
+          "page": "https://vnpis.com/in-tampon",
+          "clicks": 8,
+          "impressions": 45,
+          "ctr": 0.17777777777777778,
+          "position": 4.444444444444445
+        },
+        {
+          "page": "https://vnpis.com/products/consumables/muc-in",
+          "clicks": 8,
+          "impressions": 59,
+          "ctr": 0.13559322033898305,
+          "position": 5.305084745762712
+        },
+        {
+          "page": "https://vnpis.com/blog/huong-dan-chon-do-cung-dau-tampon-silicon",
+          "clicks": 5,
+          "impressions": 27,
+          "ctr": 0.18518518518518517,
+          "position": 4.851851851851851
+        },
+        {
+          "page": "https://vnpis.com/blog/muc-in-lua-uv-muc-ep-kim",
+          "clicks": 5,
+          "impressions": 96,
+          "ctr": 0.052083333333333336,
+          "position": 6.479166666666667
+        }
+      ],
+      "padKeywords": [
+        {
+          "query": "pad printing",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 1003,
+          "position": 4.741774675972083
+        },
+        {
+          "query": "pad printing là gì",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 17,
+          "position": 5.764705882352941
+        },
+        {
+          "query": "pad print",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 14,
+          "position": 6.071428571428571
+        },
+        {
+          "query": "pad printer",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 6,
+          "position": 8
+        },
+        {
+          "query": "khuon in pad",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 15.333333333333334
+        },
+        {
+          "query": "pad printing machine",
+          "page": "https://vnpis.com/products/pad-printers",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 11.666666666666666
+        },
+        {
+          "query": "pad là gì",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 29
+        },
+        {
+          "query": "pad printer",
+          "page": "https://vnpis.com/products/pad-printers",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 50
+        },
+        {
+          "query": "pad printing ink",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 8.5
+        },
+        {
+          "query": "padprint",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 7.5
+        },
+        {
+          "query": "padprinting",
+          "page": "https://vnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 2,
+          "position": 5
+        },
+        {
+          "query": "máy in pad",
+          "page": "https://vnpis.com/solutions/pad-printing",
+          "clicks": 1,
+          "impressions": 1,
+          "position": 1
+        }
+      ]
+    },
+    {
+      "name": "inanvnpis.com",
+      "role": "Xưởng Gia Công In Ấn OEM/FDI",
+      "connected": true,
+      "property": "https://www.inanvnpis.com/",
+      "current28d": {
+        "clicks": 1,
+        "impressions": 14,
+        "ctr": 0.07142857142857142,
+        "position": 21
+      },
+      "previous28d": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 86
+      },
+      "current7d": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0,
+        "position": 3.8
+      },
+      "previous7d": {
+        "clicks": 1,
+        "impressions": 7,
+        "ctr": 0.14285714285714285,
+        "position": 17.285714285714285
+      },
+      "sitemaps": [
+        {
+          "path": "https://www.inanvnpis.com/sitemap.xml",
+          "lastSubmitted": "2026-12-23T01:53:37.416Z",
+          "warnings": 0,
+          "errors": 0,
+          "submittedUrls": 166
+        }
+      ],
+      "focusQueries": [
+        {
+          "query": "vnpis",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        }
+      ],
+      "topPages": [
+        {
+          "page": "https://www.inanvnpis.com/",
+          "clicks": 1,
+          "impressions": 8,
+          "ctr": 0.125,
+          "position": 24.25
+        },
+        {
+          "page": "https://www.inanvnpis.com/blog",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 91
+        },
+        {
+          "page": "https://www.inanvnpis.com/blog/cau-tao-va-nguyen-ly-hoat-dong-cua-may-in-tampon",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        },
+        {
+          "page": "https://www.inanvnpis.com/blog/muc-in-nhua-pp-pe-chua-xu-ly-henkey-ppex-2",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 4.5
+        },
+        {
+          "page": "https://www.inanvnpis.com/blog/muc-in-tampon-kinh-kim-loai-dubuit-mg-pad",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 1
+        }
+      ],
+      "padKeywords": []
+    },
+    {
+      "name": "cuuhodauin.com",
+      "role": "Phòng Lab Cứu Hộ & Phục Hồi Đầu In",
+      "connected": true,
+      "property": "https://www.cuuhodauin.com/",
+      "current28d": {
+        "clicks": 1,
+        "impressions": 15,
+        "ctr": 0.06666666666666667,
+        "position": 16.933333333333334
+      },
+      "previous28d": {
+        "clicks": 0,
+        "impressions": 24,
+        "ctr": 0,
+        "position": 9.666666666666666
+      },
+      "current7d": {
+        "clicks": 0,
+        "impressions": 0,
+        "ctr": 0,
+        "position": 0
+      },
+      "previous7d": {
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 9
+      },
+      "sitemaps": [
+        {
+          "path": "https://www.cuuhodauin.com/sitemap.xml",
+          "lastSubmitted": "2026-12-22T01:01:34.259Z",
+          "warnings": 0,
+          "errors": 0,
+          "submittedUrls": 27
+        }
+      ],
+      "focusQueries": [],
+      "topPages": [
+        {
+          "page": "https://www.cuuhodauin.com/kien-thuc",
+          "clicks": 1,
+          "impressions": 1,
+          "ctr": 1,
+          "position": 12
+        },
+        {
+          "page": "https://www.cuuhodauin.com/",
+          "clicks": 0,
+          "impressions": 9,
+          "ctr": 0,
+          "position": 17.22222222222222
+        },
+        {
+          "page": "https://www.cuuhodauin.com/kien-thuc/week_02_cuuhodauin_01",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 8.666666666666668
+        },
+        {
+          "page": "https://www.cuuhodauin.com/kien-thuc/week_11_cuuhodauin_03",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 30.5
+        },
+        {
+          "page": "https://www.cuuhodauin.com/kien-thuc/week_47_cuuhodauin_03",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 5
+        }
+      ],
+      "padKeywords": []
+    }
+  ]
+}

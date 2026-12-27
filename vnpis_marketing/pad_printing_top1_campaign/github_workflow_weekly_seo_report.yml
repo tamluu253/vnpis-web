@@ -1,0 +1,35 @@
+name: VNPIS Weekly Live SEO Report (3 Websites -> info@vnpis.com)
+
+on:
+  schedule:
+    # Tự động gửi báo cáo SEO thật lúc 08:30 AM (giờ Việt Nam = 01:30 UTC) mỗi sáng Thứ 2 hàng tuần
+    - cron: '30 1 * * 1'
+  workflow_dispatch: # Bấm nút chạy thủ công bất kỳ lúc nào
+
+jobs:
+  weekly-seo-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Dependencies
+        run: |
+          npm --prefix vnpis-web install googleapis nodemailer --no-save
+
+      - name: Pull Live GSC Data & Email info@vnpis.com
+        env:
+          GA_CLIENT_EMAIL: ${{ secrets.GA_CLIENT_EMAIL }}
+          GA_PRIVATE_KEY: ${{ secrets.GA_PRIVATE_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_EMAIL: info@vnpis.com
+        run: |
+          node vnpis_marketing/scripts/check_3_sites_seo_rankings.js --email

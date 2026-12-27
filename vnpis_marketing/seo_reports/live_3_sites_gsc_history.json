@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-12-27",
+    "sites": [
+      {
+        "name": "vnpis.com",
+        "clicks28d": 112,
+        "impressions28d": 3069,
+        "avgPos28d": 9.04
+      },
+      {
+        "name": "inanvnpis.com",
+        "clicks28d": 1,
+        "impressions28d": 14,
+        "avgPos28d": 21
+      },
+      {
+        "name": "cuuhodauin.com",
+        "clicks28d": 1,
+        "impressions28d": 15,
+        "avgPos28d": 16.93
+      }
+    ]
+  }
+]
