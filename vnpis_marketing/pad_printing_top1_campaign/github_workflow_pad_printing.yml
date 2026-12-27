@@ -28,7 +28,17 @@ jobs:
           git config user.name "VNPIS SEO Automation Bot"
           git config user.email "seo-bot@vnpis.com"
 
-      - name: Publish Due Pad Printing SEO Articles
+      - name: Install Mailer Dependency
+        run: |
+          npm --prefix vnpis-web install nodemailer --no-save
+
+      - name: Publish Due Pad Printing SEO Articles & Email info@vnpis.com
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_EMAIL: info@vnpis.com
         run: |
           node vnpis_marketing/scripts/auto_publish_pad_printing_posts.js --no-git
 
