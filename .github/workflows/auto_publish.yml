@@ -30,6 +30,19 @@ jobs:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           TARGET_EMAIL: ${{ secrets.TARGET_EMAIL }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_MACHINES_ID: ${{ secrets.FB_PAGE_MACHINES_ID }}
+          FB_PAGE_MACHINES_TOKEN: ${{ secrets.FB_PAGE_MACHINES_TOKEN }}
+          FB_PAGE_SOLUTIONS_ID: ${{ secrets.FB_PAGE_SOLUTIONS_ID }}
+          FB_PAGE_SOLUTIONS_TOKEN: ${{ secrets.FB_PAGE_SOLUTIONS_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
         run: |
           node scripts/auto_publish_weekly.js
           echo "✅ Cloud Cron Execution Completed Successfully at $(date)"
